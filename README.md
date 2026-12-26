@@ -1,7 +1,7 @@
 # ジェミニシェル エージェント / Gemini Shell Agent (gemini_cli)
 
-Public local command-line shell and agent toolkit for Windows PowerShell (pwsh.exe) and WSL (日英併記 / Bilingual JA & EN).  
-Windows PowerShell (pwsh.exe) および WSL 向けの公開ローカル CLI エージェントです。
+Windows PowerShell (pwsh.exe) および WSL 向けの公開ローカル CLI エージェントです。  
+A public local command-line shell and agent toolkit for Windows PowerShell (pwsh.exe) and WSL (Bilingual JA & EN).
 
 > Note: 独自実装のローカル CLI であり、Google 公式 @google/gemini-cli や Antigravity CLI (gy) とは別物です。 / Standalone local CLI, distinct from Google's official @google/gemini-cli and Antigravity CLI (gy).
 
