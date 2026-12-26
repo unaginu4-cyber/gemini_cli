@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.bak
+*.bak2
+*.bak3
+quarantine_broken/
+error_exports/
+history_backups/
