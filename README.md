@@ -1,8 +1,9 @@
-# Gemini Shell Agent (gemini_cli)
+# ジェミニシェル エージェント / Gemini Shell Agent (gemini_cli)
 
-Local command-line shell and agent toolkit for Windows PowerShell (pwsh.exe) and WSL.
+Windows PowerShell (pwsh.exe) および WSL 向けのローカル CLI エージェントです。  
+A local command-line shell and agent toolkit for Windows PowerShell (pwsh.exe) and WSL.
 
-## Components
-- gemini_shell.py: Interactive CLI entry (gsh)
-- gemini_shell_agent.py: Agent runner and workflow logic
-- egister_program.ps1: Script registration and programs_registry.jsonl ledger helper
+## 主な構成 / Components
+- gemini_shell.py: 対話型 CLI エントリ (gsh) / Interactive CLI entry (gsh)
+- gemini_shell_agent.py: エージェント実行・ワークフロー制御 / Agent runner and workflow logic
+- egister_program.ps1: スクリプト登録および programs_registry.jsonl 台帳管理 / Script registration and ledger helper
