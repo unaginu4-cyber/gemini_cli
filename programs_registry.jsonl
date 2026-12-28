@@ -1,3 +1,4 @@
 {"timestamp":"2026-12-26T17:46:40.3839608+09:00","name":"tool_check.py","path":"C:\\Users\\user\\gemini_cli\\tool_check.py","bytes":187,"alias":"","note":"health helper"}
 {"timestamp":"2026-12-26T17:46:56.2375773+09:00","name":"my_tool.py","path":"C:\\Users\\user\\gemini_cli\\my_tool.py","bytes":105,"alias":"mtool","note":""}
 {"timestamp":"2026-12-26T17:47:22.5254969+09:00","name":"quick_diag.ps1","path":"C:\\Users\\user\\gemini_cli\\quick_diag.ps1","bytes":86,"alias":"qdiag","note":""}
+{"timestamp":"2026-12-26T19:25:40.6652700+09:00","display_name":"ジェミニシェル エージェント","name":"gemini_shell_agent.py","entry_shell":"gemini_shell.py","alias":"gsh","account":"unaginu4-cyber","repo_name":"gemini_cli","note":"表示名をジェミニシェル エージェントへ統一"}
